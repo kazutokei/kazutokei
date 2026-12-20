@@ -14,18 +14,10 @@
 </p>
 
 <p>
-  <a href="https://kentchavo.is-a.dev/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-kentchavo.is--a.dev-007A4D?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://kentchavo.is-a.dev/Kent-Chavo_Resume.pdf">
-    <img src="https://img.shields.io/badge/RESUME-PDF-18181B?style=flat-square&logo=readthedocs&logoColor=10B981" alt="Resume" />
-  </a>
-  <a href="mailto:chavo.kentjohn@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-chavo.kentjohn%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" />
-  </a>
-  <a href="https://orcid.org/0009-0007-8788-664X">
-    <img src="https://img.shields.io/badge/ORCID-0009--0007--8788--664X-18181B?style=flat-square&logo=orcid&logoColor=10B981" alt="ORCID" />
-  </a>
+  <a href="https://kentchavo.is-a.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-kentchavo.is--a.dev-007A4D?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://kentchavo.is-a.dev/Kent-Chavo_Resume.pdf"><img src="https://img.shields.io/badge/RESUME-PDF-18181B?style=flat-square&logo=readthedocs&logoColor=10B981" alt="Resume" /></a>
+  <a href="mailto:chavo.kentjohn@gmail.com"><img src="https://img.shields.io/badge/EMAIL-chavo.kentjohn%40gmail.com-18181B?style=flat-square&logo=gmail&logoColor=10B981" alt="Email" /></a>
+  <a href="https://orcid.org/0009-0007-8788-664X"><img src="https://img.shields.io/badge/ORCID-0009--0007--8788--664X-18181B?style=flat-square&logo=orcid&logoColor=10B981" alt="ORCID" /></a>
 </p>
 
 </div>
@@ -57,8 +49,8 @@ const kent = {
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,flutter,tailwind,vite,py,django,php,laravel,postgres,supabase,sqlite,git,github,vercel,figma,ps,pr,latex&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,react,flutter,tailwind,vite,py,django,php,laravel,postgres,supabase,sqlite,git,github,vercel,figma,ps,pr,latex&perline=10&theme=light" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cflutter%2Ctailwind%2Cvite%2Cpy%2Cdjango%2Cphp%2Claravel%2Cpostgres%2Csupabase%2Csqlite%2Cgit%2Cgithub%2Cvercel%2Cfigma%2Cps%2Cpr%2Clatex&perline=10&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cflutter%2Ctailwind%2Cvite%2Cpy%2Cdjango%2Cphp%2Claravel%2Cpostgres%2Csupabase%2Csqlite%2Cgit%2Cgithub%2Cvercel%2Cfigma%2Cps%2Cpr%2Clatex&perline=10&theme=light" />
     <img src="https://skillicons.dev/icons?i=ts,js,react,flutter,tailwind,vite,py,django,php,laravel,postgres,supabase,sqlite,git,github,vercel,figma,ps,pr,latex&perline=10&theme=dark" alt="Tech Stack" />
   </picture>
 </div>
