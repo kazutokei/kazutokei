@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 176" width="1200" height="176">
+  <style>
+    .sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,'SF Mono',Menlo,'Liberation Mono',monospace}
+    .px{shape-rendering:crispEdges}
+    .cur{animation:bl 1.1s steps(1) infinite}
+    @keyframes bl{50%{opacity:0}}
+    .tw{animation:tw 3s steps(2) infinite}.tw2{animation:tw 4.2s steps(2) infinite 1.2s}
+    @keyframes tw{50%{opacity:.2}}
+    .eye{animation:eye 4s steps(1) infinite}
+    @keyframes eye{0%,92%{opacity:1}93%,97%{opacity:0}}
+    .ceye{animation:eye 5s steps(1) infinite 1.5s}
+    .ctail{transform-box:fill-box;transform-origin:0% 100%;animation:wag 1.8s ease-in-out infinite}
+    @keyframes wag{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(16deg)}}
+    .sh{animation:sh 4s linear infinite}
+    @keyframes sh{0%{transform:translateX(0)}100%{transform:translateX(-28px)}}
+    /* Riverside roam: wanders along the green bank (x=766 to x=1092) */
+    .froam{animation:froam 15s linear infinite}
+    @keyframes froam{
+      0%{transform:translateX(772px)}
+      8%{transform:translateX(772px)}
+      42%{transform:translateX(1078px)}
+      54%{transform:translateX(1078px)}
+      88%{transform:translateX(772px)}
+      100%{transform:translateX(772px)}
+    }
+    .fflip{transform-box:fill-box;transform-origin:11px 9px;animation:fflip 15s steps(1) infinite}
+    @keyframes fflip{
+      0%,42%{transform:scaleX(1)}
+      54%,88%{transform:scaleX(-1)}
+      100%{transform:scaleX(1)}
+    }
+    .flegA{animation:fstepA 0.36s steps(2) infinite}
+    .flegB{animation:fstepB 0.36s steps(2) infinite}
+    @keyframes fstepA{0%{transform:translateY(0)}50%{transform:translateY(-1.5px)}}
+    @keyframes fstepB{0%{transform:translateY(-1.5px)}50%{transform:translateY(0)}}
+  </style>
+  <defs>
+    <clipPath id="fc"><rect x="1" y="1" width="1198" height="174" rx="16"/></clipPath>
+    <clipPath id="scn"><rect x="748" y="18" width="424" height="140" rx="12"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fc)">
+    <rect x="1" y="1" width="1198" height="174" rx="16" fill="#FAFAF8"/>
+    <rect x="0" y="0" width="7" height="176" fill="#047857"/>
+
+    <!-- left editorial sign-off -->
+    <text class="mono" x="48" y="54" font-size="13" letter-spacing="2.5" fill="#047857">№ 06 — SIGN OFF</text>
+    <text class="mono" x="48" y="88" font-size="16" fill="#69736D">$ echo "thanks for stopping by"</text>
+    <text class="sans" x="48" y="128" font-size="25" font-weight="600" fill="#111413">Let's build something <tspan fill="#047857">→</tspan> kentchavo.is-a.dev<tspan class="mono cur" fill="#047857" font-size="23"> ▌</tspan></text>
+    <text class="mono" x="48" y="154" font-size="12" fill="#69736D">© 2026 Kent John Chavo · Cagayan de Oro, Philippines</text>
+
+    <!-- right cute mini CDO riverside vignette -->
+    <g clip-path="url(#scn)">
+      <rect x="748" y="18" width="424" height="140" fill="#D8EEE5"/>
+      <!-- night stars + crescent -->
+      <g opacity="0" fill="#F3F4F1" class="px">
+        <rect class="tw" x="780" y="34" width="3" height="3"/>
+        <rect class="tw2" x="840" y="52" width="3" height="3"/>
+        <rect class="tw" x="920" y="30" width="3" height="3"/>
+        <rect class="tw2" x="1020" y="46" width="3" height="3"/>
+        <circle cx="1122" cy="48" r="14" fill="#F3F4F1" shape-rendering="geometricPrecision"/>
+        <circle cx="1129" cy="43" r="12" fill="#D8EEE5" shape-rendering="geometricPrecision"/>
+      </g>
+      <!-- day sun + cloud -->
+      <g opacity="1">
+        <circle cx="1122" cy="48" r="15" fill="#F2B544"/>
+        <g fill="#FFFFFF" class="px">
+          <rect x="820" y="40" width="48" height="9"/><rect x="830" y="32" width="26" height="8"/>
+          <rect x="1010" y="52" width="38" height="8"/><rect x="1018" y="45" width="20" height="7"/>
+        </g>
+      </g>
+      <!-- hills -->
+      <polygon points="748,112 810,82 878,104 950,74 1030,100 1106,72 1172,96 1172,126 748,126" fill="#9CC9B8"/>
+      <!-- mini skyline -->
+      <g class="px" fill="#5F8C80">
+        <rect x="764" y="96" width="28" height="30"/><rect x="798" y="84" width="24" height="42"/>
+        <rect x="828" y="98" width="20" height="28"/><rect x="970" y="82" width="32" height="44"/>
+        <rect x="1010" y="72" width="38" height="54"/><rect x="1056" y="90" width="26" height="36"/>
+        <rect x="1090" y="80" width="30" height="46"/><rect x="1128" y="96" width="28" height="30"/>
+      </g>
+      <g class="px" fill="#CFE8DF" opacity=".85">
+        <rect x="804" y="92" width="4" height="5"/><rect x="812" y="92" width="4" height="5"/>
+        <rect x="804" y="102" width="4" height="5"/><rect x="812" y="102" width="4" height="5"/>
+        <rect x="978" y="90" width="4" height="5"/><rect x="988" y="90" width="4" height="5"/>
+        <rect x="1018" y="80" width="4" height="5"/><rect x="1028" y="80" width="4" height="5"/><rect x="1038" y="80" width="4" height="5"/>
+        <rect x="1018" y="92" width="4" height="5"/><rect x="1028" y="92" width="4" height="5"/><rect x="1038" y="92" width="4" height="5"/>
+        <rect x="1098" y="88" width="4" height="5"/><rect x="1108" y="88" width="4" height="5"/>
+      </g>
+      <!-- river -->
+      <rect class="px" x="748" y="122" width="424" height="18" fill="#6CB6C4"/>
+      <g class="px sh" fill="#BFE7EE">
+        <rect x="770" y="128" width="34" height="2"/><rect x="860" y="133" width="42" height="2"/>
+        <rect x="960" y="127" width="28" height="2"/><rect x="1050" y="134" width="46" height="2"/><rect x="1140" y="128" width="34" height="2"/>
+      </g>
+      <!-- bank -->
+      <rect class="px" x="748" y="140" width="424" height="20" fill="#4F9A6B"/>
+      <!-- cute tree -->
+      <g class="px">
+        <rect x="1116" y="120" width="6" height="22" fill="#5B4430"/>
+        <rect x="1102" y="98" width="34" height="22" fill="#2F7A4F"/>
+        <rect x="1108" y="90" width="22" height="8" fill="#2F7A4F"/>
+      </g>
+      <!-- tiny pixel Kent + laptop -->
+      <g class="px" transform="translate(888,112)">
+        <rect x="0" y="0" width="16" height="6" fill="#1B1B1B"/>
+        <rect x="0" y="6" width="16" height="14" fill="#D9A57B"/>
+        <rect x="0" y="6" width="4" height="8" fill="#1B1B1B"/>
+        <rect class="eye" x="10" y="10" width="3" height="3" fill="#1B1B1B"/>
+        <rect x="-4" y="20" width="22" height="16" fill="#047857"/>
+        <rect x="16" y="28" width="20" height="8" fill="#2A3A44"/>
+        <rect x="20" y="24" width="22" height="4" fill="#A8B3AE"/>
+        <rect x="38" y="12" width="4" height="14" fill="#A8B3AE"/>
+        <rect x="28" y="13" width="10" height="11" fill="#34D399" opacity=".35"/>
+      </g>
+      <!-- tiny speech bubble -->
+      <g class="px">
+        <rect x="832" y="84" width="68" height="20" rx="3" fill="#F4F1EA" shape-rendering="geometricPrecision"/>
+        <rect x="884" y="104" width="5" height="5" fill="#F4F1EA"/>
+        <text class="mono" x="840" y="98" font-size="11" font-weight="700" fill="#111413">git push</text>
+      </g>
+      <!-- roaming black cat walking along the riverbank -->
+      <g class="px" transform="translate(0,132)">
+        <g class="froam">
+          <g class="fflip">
+            <g class="ctail">
+              <rect x="-6" y="6" width="7" height="3" fill="#141716"/>
+              <rect x="-8" y="0" width="3" height="7" fill="#141716"/>
+            </g>
+            <rect x="0" y="6" width="18" height="9" fill="#141716"/>
+            <rect x="13" y="0" width="11" height="9" fill="#141716"/>
+            <polygon points="13,0 13,-4 16,0" fill="#141716"/>
+            <polygon points="20,0 24,-4 24,0" fill="#141716"/>
+            <g class="ceye" style="transform-origin:19px 4px">
+              <rect x="15" y="3" width="2" height="2" fill="#047857"/>
+              <rect x="20" y="3" width="2" height="2" fill="#047857"/>
+            </g>
+            <g class="flegA">
+              <rect x="2" y="15" width="3" height="4" fill="#141716"/>
+              <rect x="14" y="15" width="3" height="4" fill="#141716"/>
+            </g>
+            <g class="flegB">
+              <rect x="6" y="15" width="3" height="4" fill="#141716"/>
+              <rect x="10" y="15" width="3" height="4" fill="#141716"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <rect x="748" y="18" width="424" height="140" rx="12" fill="none" stroke="#DFE4DF" stroke-width="1.5"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="174" rx="16" fill="none" stroke="#DFE4DF" stroke-width="2"/>
+</svg>
