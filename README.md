@@ -51,11 +51,11 @@
 
 ### `03 // selected work`
 
-<a href="https://kentchavo.is-a.dev/">
+<a href="https://github.com/kazutokei?tab=repositories">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/projects-light.svg" />
-    <img src="assets/projects-dark.svg" width="100%" alt="Selected software projects from kentchavo.is-a.dev: Sift (Tauri v2, Rust, React, TypeScript, Tailwind), iREQUEST (React, Vite, Tailwind, Django, PostgreSQL), LocatR (Python, SQLite, QRCode), Name Draw (React, Supabase, Vercel), and AListō (React, TypeScript, Django, PostgreSQL)." />
+    <img src="assets/projects-dark.svg" width="100%" alt="Selected software projects on GitHub (kazutokei): Sift (Tauri v2, Rust, React, TypeScript, Tailwind), iREQUEST (React, Vite, Tailwind, Django, PostgreSQL), LocatR (Python, SQLite, QRCode), Name Draw (React, Supabase, Vercel), and AListō (React, TypeScript, Django, PostgreSQL)." />
   </picture>
 </a>
 
