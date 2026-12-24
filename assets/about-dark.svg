@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248">
+  <style>
+    .sans{font-family:'Segoe UI','Inter','Helvetica Neue',Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,'SF Mono',Menlo,'Liberation Mono',monospace}
+  </style>
+
+  <rect x="1" y="1" width="1198" height="246" rx="16" fill="#0E1110" stroke="#232A26" stroke-width="2"/>
+
+  <!-- left column: minimal bio -->
+  <text class="mono" x="52" y="50" font-size="12" letter-spacing="3" fill="#10B981">№ 01 — ABOUT</text>
+  <g class="sans" font-size="21" fill="#F3F4F1" letter-spacing="-0.2">
+    <text x="52" y="94">Bridging full-stack engineering and visual design —</text>
+    <text x="52" y="126">building dependable web, mobile, and desktop apps</text>
+    <text x="52" y="158">with clear architecture and practical craft.</text>
+  </g>
+
+  <!-- subtle research focus pills -->
+  <g transform="translate(52,184)">
+    <rect x="0" y="0" width="54" height="28" rx="14" fill="#141F1A" stroke="#232A26" stroke-width="1"/>
+    <text class="mono" x="27" y="18" font-size="12" fill="#10B981" text-anchor="middle">AI</text>
+
+    <rect x="64" y="0" width="126" height="28" rx="14" fill="#141F1A" stroke="#232A26" stroke-width="1"/>
+    <text class="mono" x="127" y="18" font-size="12" fill="#10B981" text-anchor="middle">Deep Learning</text>
+
+    <rect x="200" y="0" width="142" height="28" rx="14" fill="#141F1A" stroke="#232A26" stroke-width="1"/>
+    <text class="mono" x="271" y="18" font-size="12" fill="#10B981" text-anchor="middle">Computer Vision</text>
+  </g>
+
+  <!-- hairline vertical divider -->
+  <line x1="600" y1="36" x2="600" y2="212" stroke="#232A26" stroke-width="1.5"/>
+
+  <!-- right column: minimal experience timeline -->
+  <text class="mono" x="642" y="50" font-size="12" letter-spacing="3" fill="#7A847E">EXPERIENCE</text>
+
+  <!-- connecting hairline -->
+  <line x1="649" y1="82" x2="649" y2="152" stroke="#232A26" stroke-width="1.5"/>
+
+  <!-- dot 1 -->
+  <circle cx="649" cy="82" r="4.5" fill="#10B981"/>
+  <text class="mono" x="668" y="86" font-size="12" fill="#7A847E">2026</text>
+  <text class="sans" x="722" y="86" font-size="15.5" font-weight="600" fill="#F3F4F1">CK Children's Publishing<tspan font-size="14" font-weight="400" fill="#B7C0BA">  ·  Dev &amp; QA Intern</tspan></text>
+
+  <!-- dot 2 -->
+  <circle cx="649" cy="117" r="4.5" fill="#10B981"/>
+  <text class="mono" x="668" y="121" font-size="12" fill="#7A847E">2025</text>
+  <text class="sans" x="722" y="121" font-size="15.5" font-weight="600" fill="#F3F4F1">USTP CDO Registrar<tspan font-size="14" font-weight="400" fill="#B7C0BA">  ·  PM &amp; Frontend Dev</tspan></text>
+
+  <!-- dot 3 -->
+  <circle cx="649" cy="152" r="4.5" fill="#10B981"/>
+  <text class="mono" x="668" y="156" font-size="12" fill="#7A847E">2023–</text>
+  <text class="sans" x="722" y="156" font-size="15.5" font-weight="600" fill="#F3F4F1">Freelance<tspan font-size="14" font-weight="400" fill="#B7C0BA">  ·  Graphic Design &amp; Video (100+)</tspan></text>
+
+  <!-- subtle horizontal divider -->
+  <line x1="642" y1="178" x2="1148" y2="178" stroke="#232A26" stroke-width="1"/>
+
+  <!-- languages row -->
+  <text class="mono" x="642" y="205" font-size="11.5" letter-spacing="2" fill="#7A847E">LANG</text>
+  <text class="sans" x="700" y="205" font-size="14.5" fill="#B7C0BA">English  <tspan fill="#10B981">·</tspan>  Filipino  <tspan fill="#10B981">·</tspan>  Cebuano  <tspan fill="#10B981">·</tspan>  Japanese <tspan fill="#7A847E">(learning)</tspan></text>
+</svg>
