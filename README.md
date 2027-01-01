@@ -18,7 +18,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg" />
-  <img src="assets/about-dark.svg" width="100%" alt="About Kent John Chavo: Bridging full-stack engineering and visual design. Research focus: AI, Deep Learning, Computer Vision. Experience at CK Children's Publishing, USTP CDO Registrar, and Freelance Graphic Design & Video. Languages: English, Filipino, Cebuano, Japanese (learning)." />
+  <img src="assets/about-dark.svg" width="100%" alt="About Kent John Chavo: Bridging full-stack engineering and visual design. Research focus: AI, Deep Learning. Experience at CK Children's Publishing, USTP CDO Registrar, and Freelance Graphic Design & Video. Languages: English, Filipino, Cebuano, Japanese (learning)." />
 </picture>
 
 <picture>
