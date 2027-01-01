@@ -48,7 +48,7 @@
   <!-- dot 3 -->
   <circle cx="649" cy="152" r="4.5" fill="#10B981"/>
   <text class="mono" x="668" y="156" font-size="12" fill="#7A847E">2023–</text>
-  <text class="sans" x="722" y="156" font-size="15.5" font-weight="600" fill="#F3F4F1">Freelance<tspan font-size="14" font-weight="400" fill="#B7C0BA">  ·  Graphic Design &amp; Video (100+)</tspan></text>
+  <text class="sans" x="722" y="156" font-size="15.5" font-weight="600" fill="#F3F4F1">Freelance<tspan font-size="14" font-weight="400" fill="#B7C0BA">  ·  Graphic Design &amp; Video</tspan></text>
 
   <!-- subtle horizontal divider -->
   <line x1="642" y1="178" x2="1148" y2="178" stroke="#232A26" stroke-width="1"/>
