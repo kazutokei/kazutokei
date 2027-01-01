@@ -159,23 +159,16 @@
       <text class="mono" x="0" y="68" font-size="12" letter-spacing="1.5" fill="#69736D">YEARS EXP</text>
       <text class="sans" x="0" y="88" font-size="13" fill="#3F4843">dev &amp; design</text>
     </g>
-    <line x1="668" y1="78" x2="668" y2="162" stroke="#DFE4DF" stroke-width="1"/>
+    <line x1="714" y1="78" x2="714" y2="162" stroke="#DFE4DF" stroke-width="1"/>
 
-    <g transform="translate(692,74)">
+    <g transform="translate(738,74)">
       <text class="sans" x="0" y="42" font-size="44" font-weight="700" fill="#111413" letter-spacing="-1">6<tspan fill="#047857">+</tspan></text>
       <text class="mono" x="0" y="68" font-size="12" letter-spacing="1.5" fill="#69736D">SOFTWARE</text>
       <text class="sans" x="0" y="88" font-size="13" fill="#3F4843">web · mobile · desktop</text>
     </g>
-    <line x1="858" y1="78" x2="858" y2="162" stroke="#DFE4DF" stroke-width="1"/>
+    <line x1="934" y1="78" x2="934" y2="162" stroke="#DFE4DF" stroke-width="1"/>
 
-    <g transform="translate(882,74)">
-      <text class="sans" x="0" y="42" font-size="44" font-weight="700" fill="#111413" letter-spacing="-1">100<tspan fill="#047857">+</tspan></text>
-      <text class="mono" x="0" y="68" font-size="12" letter-spacing="1.5" fill="#69736D">DESIGN WORKS</text>
-      <text class="sans" x="0" y="88" font-size="13" fill="#3F4843">brand · print · video</text>
-    </g>
-    <line x1="1038" y1="78" x2="1038" y2="162" stroke="#DFE4DF" stroke-width="1"/>
-
-    <g transform="translate(1062,74)">
+    <g transform="translate(958,74)">
       <text class="sans" x="0" y="42" font-size="44" font-weight="700" fill="#111413" letter-spacing="-1">2<tspan fill="#047857">+</tspan></text>
       <text class="mono" x="0" y="68" font-size="12" letter-spacing="1.5" fill="#69736D">CLIENT SYSTEMS</text>
       <text class="sans" x="0" y="88" font-size="13" fill="#3F4843">USTP Registrar</text>
