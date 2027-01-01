@@ -24,7 +24,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/studio-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/studio-light.svg" />
-  <img src="assets/studio-dark.svg" width="100%" alt="Cute pixel desk with dual monitors (code and design canvas), a black cat roaming across the desk, potted plant, and steaming mug alongside Kent's portfolio stats: 2+ years exp, 6+ software projects, 100+ design works, 2+ client systems." />
+  <img src="assets/studio-dark.svg" width="100%" alt="Cute pixel desk with dual monitors (code and design canvas), a black cat roaming across the desk, potted plant, and steaming mug alongside Kent's portfolio stats: 2+ years exp, 6+ software projects, 2+ client systems." />
 </picture>
 
 ---
@@ -59,7 +59,7 @@
   </picture>
 </a>
 
-<sub>→ Full project showcase, graphic design archive (100+ works), and video reel at <a href="https://kentchavo.is-a.dev/">kentchavo.is-a.dev</a>.</sub>
+<sub>→ Full project showcase, graphic design archive, and video reel at <a href="https://kentchavo.is-a.dev/">kentchavo.is-a.dev</a>.</sub>
 
 ---
 
